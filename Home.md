@@ -1,31 +1,78 @@
-## 🔗 Tunneling Setup (Updated: June–July 2025)
+# Welcome to PhisherMan Wiki
 
-PhisherMan currently supports automated tunneling services to expose your local phishing server to the internet. The following tunnelers are integrated and tested for stability and performance.
+**PhisherMan** is a powerful, automated phishing toolkit designed for educational and research purposes. It simplifies the process of launching phishing pages and exposing them via stable tunneling services.
 
----
-
-### ✅ Supported Tunnelers
-
-* **Cloudflared** – Fast, secure, and reliable tunneling.
-* **localhost.run** – Simple and lightweight SSH-based tunneling.
-
-> ⚙️ These services are verified to work efficiently without requiring user login or complex setup.
+> ⚠️ This tool is intended for **ethical use only** — educational, research, and authorized testing. Misuse can lead to legal consequences.
 
 ---
 
-### ❌ Removed Tunnelers
+## 🚀 Features
 
-* **Serveo** – Discontinued; the service is no longer available.
-
----
-
-### 📝 Important Notes
-
-* While **Serveo** was once the most stable and seamless tunneling option, it has been shut down.
-* Many modern alternatives (like LocalXpose or TryCloudflare) require user authentication or API keys, which complicates automation and reduce script efficiency.
-* We **strongly recommend** using **Cloudflared** and **localhost.run** for now.
-* Our team is actively exploring new tunneling methods that are both efficient and automation-friendly.
+* Automated phishing page setup
+* Stable tunneling with **Cloudflared** and **localhost.run**
+* Lightweight and fast
+* No login required for tunnelers
+* Actively maintained
 
 ---
 
-Thank you for using **PhisherMan**. Stay updated for upcoming integrations!
+## ⚙️ System Requirements
+
+* **OS:** Linux (recommended), macOS, android
+* **Python:** 3.6 or higher
+* **Git:** Required
+* **Dependencies:** Listed in `requirements.txt`
+
+---
+
+## 📦 Installation
+
+Open your terminal and run the following commands:
+
+```bash
+git clone https://github.com/WorkofAditya/PhisherMan.git
+cd PhisherMan
+chmod +x Phisherman.py
+pip install -r requirements.txt
+```
+
+> ✅ You’re now ready to run the tool.
+
+---
+
+## 🛠️ Running PhisherMan
+
+Use the command below to start the tool:
+
+```bash
+python3 Phisherman.py
+```
+
+Follow the on-screen instructions to:
+
+1. Choose a phishing site template.
+2. Select a tunneling method ([Cloudflared](https://github.com/cloudflare/cloudflared) or [localhost.run](https://localhost.run/)).
+3. Launch the page and wait for the link to be generated.
+
+---
+
+## 📚 Tunneling Setup
+
+PhisherMan supports two stable tunneling services:
+
+* [Cloudflared](https://github.com/cloudflare/cloudflared)
+* [localhost.run](https://localhost.run)
+
+For more info, visit 👉 [Tunneling Setup](./Tunneling-Setup)
+
+---
+
+## 🧑‍💻 Contributing
+
+Want to improve PhisherMan? Contributions are welcome!
+
+---
+
+## 📄 License
+
+This project is licensed under the **Use-Only [License](https://raw.githubusercontent.com/WorkofAditya/PhisherMan/refs/heads/main/LICENSE).**
