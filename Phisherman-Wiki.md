@@ -63,7 +63,7 @@ PhisherMan supports two stable tunneling services:
 * [Cloudflared](https://github.com/cloudflare/cloudflared)
 * [localhost.run](https://localhost.run)
 
-For more info, visit 👉 [Tunneling Setup](./Tunneling-Setup)
+For more info, visit 👉 [Tunneling Setup](https://github.com/WorkofAditya/PhisherMan/wiki/Tunneling-Setup)
 
 ---
 
