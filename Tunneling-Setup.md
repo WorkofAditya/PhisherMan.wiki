@@ -6,25 +6,19 @@ PhisherMan currently supports automated tunneling services to expose your local 
 
 ### ✅ Supported Tunnelers
 
-* **Cloudflared** – Fast, secure, and reliable tunneling.
-* **localhost.run** – Simple and lightweight SSH-based tunneling.
+* **Cloudflared** 
+* **localhost.run** 
+* **Serveo** 
 
 > ⚙️ These services are verified to work efficiently without requiring user login or complex setup.
 
----
-
-### ❌ Removed Tunnelers
-
-* **Serveo** – Discontinued; the service is no longer available.
 
 ---
 
 ### 📝 Important Notes
 
-* While **Serveo** was once the most stable and seamless tunneling option, it has been shut down.
-* Many modern alternatives (like LocalXpose or TryCloudflare) require user authentication or API keys, which complicates automation and reduce script efficiency.
-* We **strongly recommend** using **Cloudflared** and **localhost.run** for now.
-* Our team is actively exploring new tunneling methods that are both efficient and automation-friendly.
+* **Serveo** is now live again and working properly with **PhisherMan**
+* Many modern alternatives require user authentication or API keys, which complicates automation and reduce script efficiency.
 
 ---
 
